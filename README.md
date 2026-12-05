@@ -1,5 +1,7 @@
 # Bounded-Average Istijrar Contracts for Electricity — replication code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24876623.svg)](https://doi.org/10.5281/zenodo.24876623)
+
 This code reproduces every table, figure and number reported in the paper
 *Bounded-Average Istijrar Contracts for Electricity: Valuation under Price Spike Risk and Balanced
 Bounds: Evidence from the Australian National Electricity Market* (submitted to *Mathematics*, MDPI).
@@ -109,4 +111,4 @@ istijrar/figures.py      Figures 1-7
 ## 7. Licence and citation
 
 The code is released under the MIT licence (see `LICENSE`). If you use it, please cite the paper above.
-The archived version of this repository is available on Zenodo.
+The archived version of this repository is available on Zenodo: https://doi.org/10.5281/zenodo.24876623 (version v1.0; all versions: https://doi.org/10.5281/zenodo.24876622).
